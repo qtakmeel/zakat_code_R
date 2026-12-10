@@ -56,7 +56,8 @@ Rscript R/05_age_facets.R
 
 Base R only; no packages are required. Runtime is a few minutes for the
 larger studies (Study 3 is the heaviest). CSV outputs land in the working
-directory.
+directory; the outputs from a full run are also packaged as
+`zakat_data.zip` under [Releases](../../releases).
 
 ## Reproducibility
 
