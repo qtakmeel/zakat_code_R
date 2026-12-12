@@ -34,6 +34,19 @@ range roughly 0.2–0.75).
 - `R/03_study3_gini.R` — Study 3: Gini coefficient of community wealth
   under each methodology vs a no-zakat baseline, constant population and
   1% growth (Table 5, Figure 9). Writes `data_gini_trajectories.csv`.
+  **Superseded.** This version computes a zakat pool but never distributes
+  it; see the correction paper and `03_study3_gini_corrected.R`.
+- `R/03_study3_gini_corrected.R` — Corrected Study 3: the pool is
+  distributed (nisab gap first, surplus to the bottom quintile), recipients
+  retain a share sigma (tamlik), and withdrawals are fixed at 4% of the
+  baseline balance. Runs sigma = 0 and 0.5. Writes
+  `data_gini_corrected.csv`. This is the script behind the correction
+  paper's tables.
+- `R/06_replicate_corrected.R` — 200 paired replications of the corrected
+  Study 3 for both sigma arms; estimates confidence intervals, rank
+  stability, and the C-vs-D gap. Writes `data_replication_corrected.csv`.
+- `R/07_figures_corrected.R` — the correction paper's three SVG figures,
+  read from the two CSVs above.
 - `R/04_study5_survival.R` — Study 5: 30-year retirement portfolio
   survival at 4% real-constant withdrawals, and the bisection for the
   living rate that keeps 90% survival (Table 6, Figure 7, Figure 8).
